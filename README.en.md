@@ -7,6 +7,7 @@
 <p align="center"><a href="README.md">Italiano</a> · <b>English</b></p>
 
 <p align="center">
+  <a href="https://plugins.qgis.org/plugins/magoh_spell/"><img src="https://img.shields.io/badge/QGIS_plugin_repository-MAGOH__Spell-589632?style=for-the-badge&logo=qgis&logoColor=white" alt="MAGOH Spell in the official QGIS plugin repository"></a>
   <a href="https://github.com/francesco-dantoni/MAGOH-Spell/releases/latest"><img src="https://img.shields.io/badge/Download_the_plugin-MAGOH__Spell__V1.0.zip-1e78b4?style=for-the-badge" alt="Download the plugin: MAGOH_Spell_V1.0.zip"></a>
 </p>
 
@@ -21,11 +22,17 @@ Developed by **Francesco D’Antoni** and **Lorena Bravi** with [MAPPA Lab](http
 
 ## Installing in QGIS
 
-> **Note:** to install the plugin, use the release ZIP, not the green **Code → Download ZIP** button or “Source code”. Those archives contain the source code of the whole repository and QGIS does not recognise them as a plugin.
+MAGOH Spell is published in the [official QGIS plugin repository](https://plugins.qgis.org/plugins/magoh_spell/).
 
-1. Click **Download the plugin** above, or open the **Releases** section, and download the `MAGOH_Spell_V1.0.zip` attachment.
-2. In QGIS open **Plugins → Manage and Install Plugins → Install from ZIP** and select the archive without extracting it.
-3. Enable **MAGOH Spell** and open **Plugins → MAGOH Spell**. From **Project and data** you can create a new project or open an existing one.
+1. In QGIS open **Plugins → Manage and Install Plugins**, **All** tab.
+2. Search for **MAGOH Spell**, select it and click **Install Plugin**.
+3. Open **Plugins → MAGOH Spell**. From **Project and data** you can create a new project or open an existing one.
+
+Updates come through the same menu, which shows when a new version is available.
+
+**Alternatively, from ZIP** (for example on a computer without access to the plugin repository): download the `MAGOH_Spell_V1.0.zip` attachment from the **Releases** section, then in QGIS open **Plugins → Manage and Install Plugins → Install from ZIP** and select the archive without extracting it.
+
+> **Note:** do not use the green **Code → Download ZIP** button or “Source code”. Those archives contain the source code of the whole repository and QGIS does not recognise them as a plugin.
 
 Before updating a project already in use, save your edits and make a copy of the GeoPackage. The metadata declare compatibility from QGIS 3.34 to 4.x. The plugin interface is available in Italian and English.
 

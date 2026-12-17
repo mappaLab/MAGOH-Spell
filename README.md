@@ -7,6 +7,7 @@
 <p align="center"><b>Italiano</b> · <a href="README.en.md">English</a></p>
 
 <p align="center">
+  <a href="https://plugins.qgis.org/plugins/magoh_spell/"><img src="https://img.shields.io/badge/Repository_QGIS-MAGOH__Spell-589632?style=for-the-badge&logo=qgis&logoColor=white" alt="MAGOH Spell nel repository ufficiale dei plugin QGIS"></a>
   <a href="https://github.com/francesco-dantoni/MAGOH-Spell/releases/latest"><img src="https://img.shields.io/badge/Scarica_il_plugin-MAGOH__Spell__V1.0.zip-1e78b4?style=for-the-badge" alt="Scarica il plugin: MAGOH_Spell_V1.0.zip"></a>
 </p>
 
@@ -21,11 +22,17 @@ Sviluppato da **Francesco D’Antoni** e **Lorena Bravi** con il [MAPPA Lab](htt
 
 ## Installazione in QGIS
 
-> **Attenzione:** per installare il plugin usa lo ZIP della release, non il pulsante verde **Code → Download ZIP** né «Source code». Quegli archivi contengono il codice sorgente dell’intero repository e QGIS non li riconosce come plugin.
+MAGOH Spell è pubblicato nel [repository ufficiale dei plugin QGIS](https://plugins.qgis.org/plugins/magoh_spell/).
 
-1. Clicca **Scarica il plugin** qui sopra, oppure apri la sezione **Releases**, e scarica l’allegato `MAGOH_Spell_V1.0.zip`.
-2. In QGIS apri **Plugin → Gestisci e installa plugin → Installa da ZIP** e seleziona l’archivio ancora compresso.
-3. Attiva **MAGOH Spell** e apri **Plugin → MAGOH Spell**. Da **Progetto e dati** puoi creare un progetto o aprirne uno esistente.
+1. In QGIS apri **Plugin → Gestisci e installa plugin**, scheda **Tutti**.
+2. Cerca **MAGOH Spell**, selezionalo e clicca **Installa plugin**.
+3. Apri **Plugin → MAGOH Spell**. Da **Progetto e dati** puoi creare un progetto o aprirne uno esistente.
+
+Gli aggiornamenti arrivano dallo stesso menu, che segnala quando è disponibile una nuova versione.
+
+**In alternativa, da ZIP** (per esempio su un computer senza accesso al repository dei plugin): scarica l’allegato `MAGOH_Spell_V1.0.zip` dalla sezione **Releases**, poi in QGIS apri **Plugin → Gestisci e installa plugin → Installa da ZIP** e seleziona l’archivio ancora compresso.
+
+> **Attenzione:** non usare il pulsante verde **Code → Download ZIP** né «Source code». Quegli archivi contengono il codice sorgente dell’intero repository e QGIS non li riconosce come plugin.
 
 Prima di aggiornare un progetto già in uso, salva le modifiche e crea una copia del GeoPackage. I metadati dichiarano compatibilità da QGIS 3.34 a 4.x.
 
